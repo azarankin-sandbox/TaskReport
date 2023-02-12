@@ -82,7 +82,7 @@ foreach ($datas as $row){ $name = html($row['name']); $comment = html($row['comm
                     </p>          
                 </div>
             </div>
-            <p class="thanks"> Thanks For Usage.<br />Version (0.2.0) Develop by (Arthur) For (Haim, Zionet).  <a href="https://github.com/w3arthur/TaskReport-WebApplication/" target="_blank">GitHub</a> .<br /></p>
+            <p class="thanks"> Thanks For Usage.<br />Version (0.2.0) Develop by (Arthur) For (Haim).  <a href="https://github.com/w3arthur/TaskReport-WebApplication/" target="_blank">GitHub</a> .<br /></p>
         </div>
       </div>  
 </body></html>
