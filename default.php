@@ -7,7 +7,7 @@
         if( postSet('password') == "haim" ){ $result =  query("UPDATE `tasks` SET `closed` = 'closed' WHERE `tasks`.`closed` = 'open';"); } ?>  //-->
 
 <!DOCTYPE html><html lang="en" xmlns="http://www.w3.org/1999/xhtml"><head><meta charset="utf-8" />
-    <title>Task Report - Zionet</title>
+    <title>Task Report</title>
     <style>
         body{ background-color: rgb(67, 83, 134); color:rgb(12, 85, 12); }
         h1, .thanks{ color:rgb(154, 218, 154); }
@@ -43,7 +43,7 @@
 </head><body>
     <div class="center globalpage">
       <div class="main">
-            <h1> Zionet - Task Report</h1>
+            <h1>Task Report</h1>
             <div class="row">
                 <div class="s40percent">
                     <form class="row" action="default.php" method="post">    
